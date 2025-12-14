@@ -1,0 +1,2 @@
+# gemini_christmas_album_v2
+gemini3生成的圣诞树相册
