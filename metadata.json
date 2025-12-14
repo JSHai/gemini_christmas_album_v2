@@ -1,0 +1,7 @@
+{
+  "name": "Golden Christmas - Luxury Edition",
+  "description": "A luxury interactive 3D Christmas experience controlled by hand gestures.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
